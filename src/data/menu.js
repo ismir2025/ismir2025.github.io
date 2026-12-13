@@ -16,6 +16,7 @@ export const MILESTONES = {
   notification: "2025-06-06", // paper acceptance notifications
   virtualPlatform: "2025-09-18", // virtual platform opens, three days before the conference
   conferenceEnd: "2025-09-26", // last day, including the satellite events after the main conference
+  afterConference: "2025-09-27", // first day after the conference
 };
 
 export const MENU = [
@@ -87,7 +88,10 @@ export const MENU = [
   {
     key: "sponsors",
     lines: ["Sponsors"],
-    windows: [{ start: "2025-04-19", end: "conferenceEnd", rank: 6 }],
+    windows: [
+      { start: "2025-04-19", end: "conferenceEnd", rank: 6 },
+      { start: "afterConference", rank: 4 },
+    ],
     items: [
       { label: "Sponsorship Opportunities", to: "sponsor-opportunities" },
       { label: "Meet the Sponsors", to: "sponsor-meet" },
@@ -96,7 +100,10 @@ export const MENU = [
   {
     key: "diversity",
     lines: ["Diversity and", "Inclusion"],
-    windows: [{ start: "launch", end: "conferenceEnd", rank: 7 }],
+    windows: [
+      { start: "launch", end: "conferenceEnd", rank: 7 },
+      { start: "afterConference", rank: 5 },
+    ],
     items: [
       { label: "Mentoring", to: "diversity-mentoring" },
       { label: "Newcomer Squad", to: "diversity-newcomer-squad" },
@@ -105,7 +112,10 @@ export const MENU = [
   {
     key: "satellite",
     lines: ["Satellite", "Events"],
-    windows: [{ start: "2025-03-05", end: "conferenceEnd", rank: 8 }],
+    windows: [
+      { start: "2025-03-05", end: "conferenceEnd", rank: 8 },
+      { start: "afterConference", rank: 3 },
+    ],
     items: [
       { label: "HCMIR", to: "satellite-hcmir" },
       { label: "DLfM", to: "satellite-dlfm" },

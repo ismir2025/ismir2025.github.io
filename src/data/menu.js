@@ -72,7 +72,8 @@ export const MENU = [
   {
     key: "attend",
     lines: ["Attend"],
-    windows: [{ start: "launch", end: "conferenceEnd", rank: 5 }],
+    // Registration reached the menu on 2025-04-05 and became part of Attend on 2025-06-03.
+    windows: [{ start: "2025-04-05", end: "conferenceEnd", rank: 5 }],
     items: [
       { label: "Registration", to: "attend-registration" },
       { label: "Financial Support", to: "attend-financial-support" },
